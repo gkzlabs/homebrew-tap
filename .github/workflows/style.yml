@@ -1,0 +1,17 @@
+name: Style
+
+on:
+  push:
+    paths:
+      - "Casks/**"
+      - ".github/workflows/style.yml"
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  style:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+      - name: brew style
+        run: brew style Casks

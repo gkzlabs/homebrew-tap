@@ -19,8 +19,9 @@ brew uninstall --cask storagebar-plus
 
 Requires macOS 15 (Sequoia) or newer on Apple Silicon (arm64).
 
-The app is ad-hoc signed (no Apple Developer ID). If macOS blocks the first launch,
-approve it in **System Settings → Privacy & Security**, or run:
+The app is ad-hoc signed (no Apple Developer ID). Homebrew quarantines the download, so
+macOS Gatekeeper asks once on first launch: click **Done**, then open
+**System Settings → Privacy & Security → Open Anyway**. Or skip the dialog:
 
 ```bash
 xattr -dr com.apple.quarantine "/Applications/StorageBar+.app"
