@@ -1,6 +1,6 @@
 cask "storagebar-plus" do
-  version "1.4"
-  sha256 "d2724ff10736bb3159fa75183ec0cd5556e041141cb9c38582f3f70e420290cc"
+  version "1.5"
+  sha256 "81c0a73bda45b4eca6f22215cd6e3c8bcb7deca20e254e4e12d26b5601f54a3c"
 
   url "https://github.com/gkzlabs/storagebar-plus/releases/download/v#{version}/StorageBarPlus-v#{version}-arm64.dmg"
   name "StorageBar+"
