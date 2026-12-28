@@ -1,0 +1,20 @@
+name: Audit cask
+
+on:
+  push:
+    paths:
+      - "Casks/**"
+      - ".github/workflows/audit.yml"
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+      - name: brew style + audit
+        run: |
+          brew tap --custom-remote "$GITHUB_WORKSPACE" gkzlabs/tap 2>/dev/null || true
+          brew style "$GITHUB_WORKSPACE/Casks"
+          brew audit --cask --strict --online "$GITHUB_WORKSPACE/Casks/storagebar-plus.rb"
