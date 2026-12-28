@@ -2,8 +2,7 @@ cask "storagebar-plus" do
   version "1.4"
   sha256 "d2724ff10736bb3159fa75183ec0cd5556e041141cb9c38582f3f70e420290cc"
 
-  url "https://github.com/gkzlabs/storagebar-plus/releases/download/v#{version}/StorageBarPlus-v#{version}-arm64.dmg",
-      verified: "github.com/gkzlabs/storagebar-plus/"
+  url "https://github.com/gkzlabs/storagebar-plus/releases/download/v#{version}/StorageBarPlus-v#{version}-arm64.dmg"
   name "StorageBar+"
   desc "Menu bar disk usage analyzer with reclaim actions and APFS coverage"
   homepage "https://github.com/gkzlabs/storagebar-plus"
